@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.git
+.gitignore
+.github
+*.md
+*.log
+.vscode
+.idea
+coverage
+.pnpm-store
+*.tsbuildinfo
